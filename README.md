@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🌊 IntelligentFlow
+<img src="./.github/assets/logo.svg" width="80" height="80" alt="IntelligentFlow logo">
+
+# IntelligentFlow
 
 **企业级 AI Agent 工作流编排平台**
 

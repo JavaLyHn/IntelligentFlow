@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
+  <title>IntelligentFlow</title>
+  <defs>
+    <linearGradient id="if-core" x1="25" y1="22" x2="35" y2="59" gradientUnits="userSpaceOnUse"><stop stop-color="#346FFF"/><stop offset="1" stop-color="#6852E3"/></linearGradient>
+    <linearGradient id="if-ring" x1="4" y1="47" x2="60" y2="14" gradientUnits="userSpaceOnUse"><stop stop-color="#12C6EC"/><stop offset=".56" stop-color="#269EFF"/><stop offset="1" stop-color="#8861F5"/></linearGradient>
+  </defs>
+  <circle cx="37.5" cy="10.5" r="8.3" fill="#4182FF"/>
+  <path fill="url(#if-core)" d="M28.3 22.5H42L39.6 30.1C34 34.1 28 37.3 22.6 39.4ZM19.1 53.3C25.7 50.5 31.6 46.9 36 43.5C33 51.5 37 52.5 46 45.6C42.5 55.3 34 61.2 26.7 61.2C21.7 61.2 18.7 58.6 19.1 53.3Z"/>
+  <path fill="url(#if-ring)" d="M22.2 25.2C11.4 34 4 44.9 12.5 44.2C26.1 43.1 54.8 24.1 55 17.2C55.1 15.2 53.3 14.5 47.8 15.4L49 11.6C59.3 8.5 64.6 12.5 60.2 21.2C54.2 33.2 25.8 52.2 10.1 53C-4.6 53.8 2 36.8 22.2 25.2Z"/>
+</svg>
